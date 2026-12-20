@@ -1,0 +1,11 @@
+{
+  "title": "At the Footbridge",
+  "author": "Kindle Daily Reader",
+  "language": "en",
+  "source_url": "https://example.org/bridge",
+  "scope": "Full text · Offline demo",
+  "rights": "Original demonstration text. The URL is a placeholder. You may copy and translate this example.",
+  "blocks": [
+    {"type": "paragraph", "text": "A twig drifted beneath the footbridge. It reached the far bank before I did."}
+  ]
+}

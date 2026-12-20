@@ -1,0 +1,11 @@
+interface:
+  display_name: Kindle Daily Reader
+  short_description: 每日精选长文、双语注释 EPUB 与确认后 Kindle 投递
+  default_prompt: 使用 $kindle-daily-reader 为我推荐今天值得读的五篇文章，等我选定后制作 EPUB，默认只交付文件。
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,26 @@
+{
+  "b1": {
+    "sentences": [
+      {
+        "text": "A twig drifted beneath the footbridge. ",
+        "translation": "一根小树枝从人行桥下漂过。"
+      },
+      {
+        "text": "It reached the far bank before I did.",
+        "translation": "它比我先到了对岸。"
+      }
+    ],
+    "words": [
+      {
+        "term": "twig",
+        "offset": 2,
+        "meaning": "小树枝，细枝。"
+      },
+      {
+        "term": "far bank",
+        "offset": 54,
+        "meaning": "河的对岸。"
+      }
+    ]
+  }
+}
